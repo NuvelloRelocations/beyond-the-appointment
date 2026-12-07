@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond the Appointment — HR &amp; Healthcare Mobility Industry Roundtable | Nuvello Relocations</title>
+  <meta name="description" content="15 January 2027, 9:00am–10:30am at Nuvello Head Office, DIP 1. Join hospital HR and medical recruitment peers to explore a more coordinated relocation and settlement pathway for international healthcare hires." />
+  <!-- Only our own files, Google Fonts, Cloudflare's human check and our registration service may load or receive data -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://beyond-the-appointment-rsvp.nuvello.workers.dev; form-action 'none'; base-uri 'none'; object-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <!-- Keep out of search engines until management approves -->
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- LinkedIn / social preview. og:image must be a full https:// URL once deployed -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Beyond the Appointment — HR &amp; Healthcare Mobility Industry Roundtable" />
+  <meta property="og:description" content="15 January 2027 · 9:00am–10:30am · Nuvello Head Office, DIP 1. Secure your interest." />
+  <meta property="og:image" content="https://nuvellorelocations.github.io/beyond-the-appointment/assets/flyer.jpg" />
+  <meta property="og:url" content="https://nuvellorelocations.github.io/beyond-the-appointment/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Desktop sizes come straight from the 1440px design (FINAL FINAL FINAL Landing page.pdf):
+       N * var(--u) = N design pixels, so the layout keeps its proportions on any desktop width. */
+    :root {
+      --u: calc(100cqw / 1440); /* cqw = page width without the scrollbar (body is the container) */
+      --olive: #7d806e;
+      --grey: #666;
+      --lime: #f7ff99;
+      --lime-text: #f8ffa5;
+      --ink: #23251f;
+      --label: #4a4c40;
+      --line: #8a8c7a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { container-type: inline-size; font-family: "Montserrat", system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.3; }
+    a { color: inherit; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      --strip: calc(177 * var(--u));                          /* where the photo band ends */
+      --photo: 0 0 / calc(1440 * var(--u)) auto no-repeat;    /* photo layer spans the 1440 design frame */
+      position: relative; overflow: hidden; color: #fff; background: var(--grey);
+    }
+    /* Photo band with the walkers cut out below it, painted over the headline as in the design;
+       text in .top and the form card sit above it */
+    .hero::after {
+      content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: url("assets/hero-photo.webp") var(--photo);
+    }
+    .hero-inner {
+      display: grid; grid-template-columns: 1fr max(300px, calc(323 * var(--u))); gap: calc(40 * var(--u));
+      padding: 0 calc(90 * var(--u)) calc(31 * var(--u)) calc(126 * var(--u));
+    }
+    .top { position: relative; z-index: 2; min-height: var(--strip); padding: calc(52 * var(--u)) 0 0 calc(14 * var(--u)); }
+    .invited { color: var(--lime); font-weight: 700; font-size: max(20px, calc(24.6 * var(--u))); line-height: 1.2; }
+    .event-type { font-weight: 700; font-size: max(12px, calc(15.4 * var(--u))); line-height: 1.24; text-transform: uppercase; }
+
+    h1 {
+      font-style: italic; font-weight: 800; text-transform: uppercase;
+      font-size: max(56px, calc(87.3 * var(--u))); line-height: .916; letter-spacing: -.005em;
+      margin-top: calc(26 * var(--u));
+    }
+    .tagline { font-weight: 700; font-size: max(14px, calc(18.2 * var(--u))); }
+
+    .facts { display: flex; flex-wrap: wrap; align-items: center; gap: 20px calc(39 * var(--u)); margin-top: calc(30 * var(--u)); }
+    .when {
+      position: relative; display: grid; place-items: center; margin-left: calc(-5 * var(--u));
+      min-width: calc(257 * var(--u)); min-height: calc(71 * var(--u)); padding: 10px 24px;
+      background: #24261f; border-radius: 999px;
+      font-weight: 700; text-align: center; font-size: max(14px, calc(16.5 * var(--u))); line-height: 1.33;
+    }
+    .when::before { /* lime dot on the pill's left edge, where the curve starts */
+      content: ""; position: absolute; left: calc(-12.5 * var(--u)); top: calc(50% - 16.5 * var(--u));
+      width: calc(25 * var(--u)); height: calc(25 * var(--u)); border-radius: 50%; background: var(--lime); z-index: 1;
+    }
+    .curve { position: absolute; left: calc(-94 * var(--u)); top: calc(50% - 4 * var(--u)); width: calc(100 * var(--u)); height: calc(900 * var(--u)); pointer-events: none; } /* runs past the hero bottom; .hero clips it */
+    .where { list-style: none; display: grid; gap: calc(13 * var(--u)); font-weight: 700; font-size: max(14px, calc(16.5 * var(--u))); }
+    .where li { display: flex; align-items: center; gap: calc(12 * var(--u)); }
+    .where svg { flex: none; width: max(16px, calc(18 * var(--u))); height: auto; }
+
+    .intro { margin-top: calc(44 * var(--u)); max-width: calc(610 * var(--u)); font-size: max(14px, calc(15.4 * var(--u))); line-height: 1.36; }
+    .intro b { font-weight: 700; }
+    .themes { list-style: none; display: flex; flex-wrap: wrap; margin-top: calc(28 * var(--u)); color: var(--lime-text); font-weight: 700; font-size: max(14px, calc(16.5 * var(--u))); }
+    .themes li + li::before { content: "\00a0·\00a0"; }
+
+    /* ---------- Form card ---------- */
+    .card {
+      position: relative; z-index: 2; align-self: start; margin-top: calc(55 * var(--u));
+      background: #fff; color: var(--ink); border-radius: calc(20 * var(--u));
+      padding: calc(16 * var(--u)) calc(36 * var(--u)) calc(14 * var(--u)) calc(35 * var(--u));
+    }
+    .card h2 { font-size: max(24px, calc(29.1 * var(--u))); font-weight: 700; line-height: 1.1; max-width: 8em; }
+    label { display: block; color: var(--label); font-size: max(10px, calc(10.5 * var(--u))); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin: calc(17 * var(--u)) 0 calc(5 * var(--u)); }
+    .card h2 + form label:first-child { margin-top: calc(13 * var(--u)); }
+    input[type=text], input[type=email], input[type=tel] {
+      width: 100%; height: max(38px, calc(42 * var(--u))); font: inherit; font-size: 1rem; padding: 0 12px;
+      border: 1.5px solid var(--line); border-radius: calc(8 * var(--u)); background: #fff;
+    }
+    input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--olive); outline-offset: 2px; }
+    .consent {
+      display: flex; gap: 6px; align-items: flex-start; justify-content: center; margin: calc(13 * var(--u)) 0 0;
+      font-size: max(11px, calc(11.3 * var(--u))); font-weight: 400; letter-spacing: 0; text-transform: none; text-align: center; line-height: 1.1;
+    }
+    .consent input { margin-top: 1px; accent-color: var(--ink); }
+    .honey { position: absolute; left: -9999px; }
+    .cf-turnstile { display: flex; justify-content: center; }
+    .cf-turnstile:has(iframe) { margin-top: 12px; }
+    button {
+      display: block; margin: calc(12 * var(--u)) auto 0;
+      min-width: calc(131 * var(--u)); height: max(40px, calc(45 * var(--u))); padding: 0 28px;
+      border: 0; border-radius: 999px; cursor: pointer; background: #24261f; color: var(--lime-text);
+      font: inherit; font-weight: 700; font-size: max(11px, calc(12 * var(--u))); letter-spacing: .1em;
+    }
+    button:hover { background: #000; }
+    button[disabled] { opacity: .6; cursor: wait; }
+    .status { margin-top: 10px; font-size: .8rem; font-weight: 600; text-align: center; }
+    .status:empty { display: none; }
+    .status.ok { color: #2f6b2f; }
+    .status.err { color: #a12a2a; }
+    .privacy { margin-top: calc(18 * var(--u)); font-size: max(10px, calc(10.5 * var(--u))); text-align: center; color: var(--label); }
+    .privacy a { font-weight: 700; color: var(--ink); }
+
+    /* ---------- Footer ---------- */
+    footer .inner {
+      min-height: calc(111 * var(--u)); padding: 10px calc(81 * var(--u)) 10px calc(48 * var(--u));
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    }
+    .brand { display: flex; align-items: center; text-decoration: none; color: var(--label); line-height: 1.2; font-size: max(13px, calc(16 * var(--u))); }
+    .brand img { width: max(36px, calc(50 * var(--u))); height: auto; }
+    .brand b { display: block; font-weight: 700; font-size: 1.16em; }
+    .members { display: flex; flex-direction: column; align-items: flex-start; }
+    .members small { font-size: max(7px, calc(8.7 * var(--u))); letter-spacing: .14em; color: #33352c; margin-bottom: 2px; }
+    .members .eura { width: max(100px, calc(135 * var(--u))); }
+    .members .werc { width: max(52px, calc(70 * var(--u))); margin-left: calc(7 * var(--u)); }
+
+    /* ---------- Mobile / tablet (Mobile.pdf layout) ---------- */
+    @media (max-width: 1023px) {
+      :root { --u: 1px; }
+      .hero {
+        --strip: 140px;
+        /* photo frame scaled so the band ends at --strip, walkers centred on screen */
+        --photo: calc(50cqw - 435px) 0 / auto 206px no-repeat;
+      }
+      .hero-inner { grid-template-columns: 1fr; gap: 0; padding: 0 22px 40px; }
+      .top { padding: 28px 0 0; }
+      .invited { font-size: 1.25rem; }
+      .event-type { font-size: .72rem; }
+      h1 { font-size: clamp(2rem, 10vw, 4.5rem); margin-top: 24px; }
+      .tagline { font-size: .95rem; }
+      .tagline br { display: none; }
+      .facts { flex-direction: column; align-items: flex-start; gap: 28px; margin-top: 32px; }
+      .when { margin-left: 0; min-width: 0; min-height: 0; padding: 12px 40px; }
+      .when::before { left: -9px; top: calc(50% - 9px); width: 18px; height: 18px; }
+      .curve { display: none; }
+      .intro { margin-top: 32px; max-width: none; }
+      .themes { flex-direction: column; margin-top: 18px; }
+      .themes li::before, .themes li + li::before { content: "·\00a0"; }
+      .card { margin-top: 36px; padding: 26px 22px 20px; border-radius: 16px; }
+      footer .inner { padding: 18px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="top">
+          <p class="invited">You’re invited</p>
+          <p class="event-type">HR &amp; Healthcare Mobility<br />Industry Roundtable</p>
+        </div>
+
+        <h1>Beyond the<br />Appointment</h1>
+        <p class="tagline">A More Coordinated Relocation and Settlement Experience<br />for International Healthcare Hires</p>
+
+        <div class="facts">
+          <p class="when">
+            <svg class="curve" viewBox="0 0 100 900" preserveAspectRatio="none" aria-hidden="true"><path d="M94 0 C40 10 2 50 2 92 C2 150 90 180 97 240 L97 900" fill="none" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke" /></svg>
+            <time datetime="2027-01-15T09:00+04:00">15th January 2027<br />9:00am until 10:30am</time>
+          </p>
+          <ul class="where">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f7ff99" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              Nuvello Head Office, DIP 1
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f7ff99" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+              Light refreshments &amp; networking to follow
+            </li>
+          </ul>
+        </div>
+
+        <p class="intro">
+          <b>Join</b> hospital <b>HR and medical recruitment</b> peers to explore <b>gaps in existing support</b>,
+          what they mean for your organisation, how an extended <b>relocation support pathway</b> could assist your <b>new hires.</b>
+        </p>
+        <ul class="themes">
+          <li>Support beyond appointment</li>
+          <li>Better settlement</li>
+          <li>Productivity &amp; retention</li>
+        </ul>
+      </div>
+
+      <section class="card" aria-labelledby="formTitle">
+        <h2 id="formTitle">Secure your interest</h2>
+        <form id="rsvp" method="post" novalidate>
+          <label for="name">Full name*</label>
+          <input id="name" name="name" type="text" autocomplete="name" required maxlength="100" />
+
+          <label for="phone">Phone number*</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="25" pattern="[\s\+\(\)\-]*(?:\d[\s\+\(\)\-]*){7,15}" />
+
+          <label for="email">Work email*</label>
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="150" />
+
+          <label for="company">Company*</label>
+          <input id="company" name="company" type="text" autocomplete="organization" required maxlength="120" />
+
+          <label for="role">Job title*</label>
+          <input id="role" name="role" type="text" autocomplete="organization-title" required maxlength="120" />
+
+          <label class="consent"><input type="checkbox" id="marketing" name="marketing" /> I agree to receive other communications from Nuvello Relocations.</label>
+
+          <!-- Spam trap: real people never fill this -->
+          <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <!-- Cloudflare Turnstile "I'm human" check; the helper verifies its token -->
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAGT2-W4RvTAUyOGP" data-size="compact" data-theme="light" data-appearance="interaction-only" data-action="rsvp"></div>
+
+          <noscript><p class="status err">This form needs JavaScript. Please turn it on, or message Nuvello Relocations on LinkedIn.</p></noscript>
+          <button type="submit">SUBMIT</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="privacy"><a href="privacy.html">Privacy Policy</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <a class="brand" href="#" aria-label="Nuvello Relocations">
+        <img src="assets/nuvello-leaf.png" alt="" />
+        <span><b>Nuvello</b>Relocations</span>
+      </a>
+      <div class="members">
+        <small>PROUD MEMBERS OF</small>
+        <img class="eura" src="assets/eura.png" alt="EuRA Supplier Member" />
+        <img class="werc" src="assets/werc.png" alt="WERC — Worldwide ERC" />
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="assets/app.js?v=1"></script>
+</body>
+</html>

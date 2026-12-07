@@ -1,0 +1,11 @@
+.claude/
+.env
+.env.*
+*.log
+docs/
+
+# Design and email source files (internal)
+/*.pdf
+/*.docx
+worker/node_modules/
+worker/.wrangler/
