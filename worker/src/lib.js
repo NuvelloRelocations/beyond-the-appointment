@@ -13,7 +13,7 @@ export const EVENT = {
 };
 const VENUE = "Nuvello Head Office, DIP 1, Dubai";
 
-const TEXT_FIELDS = { name: 100, phone: 25, email: 150, company: 120, role: 120 };
+const TEXT_FIELDS = { name: 100, phone: 25, email: 150, company: 120, role: 200 }; // role = LinkedIn profile (field name kept for compatibility)
 const ALLOWED_KEYS = new Set([...Object.keys(TEXT_FIELDS), "marketing", "token"]);
 const EMAIL_RE = /^[^\s@<>()[\]\\,;:"\u0080-\uffff]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
 const PHONE_RE = /^[\s+()-]*(?:\d[\s+()-]*){7,15}$/;
